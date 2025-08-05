@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: rgb(201, 201, 201);
+    position: relative;
+}
+
+.tbl-page {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+
+.tbl-desc {
+    color: green;
+    white-space: nowrap;
+}
+
+.underline {
+    border: 2px solid rgb(150, 150, 150);
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+.tbl-container {
+   width: 100%;
+}
+
+.tbl {
+    border-collapse: collapse;
+    width: 100%;
+    border: 2px solid green;
+}
+
+.tbl-head {
+    width: 100%;
+    
+}
+
+.tbl-head tr th:nth-child(1){
+    border: 2px solid black;
+}
